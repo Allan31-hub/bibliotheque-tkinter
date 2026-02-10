@@ -1,0 +1,23 @@
+#python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+#environnements virtuels
+.venv/
+venv/
+env/
+
+#ide
+.idea/
+*.iml
+
+#exports & données locales
+exports/
+data/db.json
+
+#os
+.DS_Store
+Thumbs.db
